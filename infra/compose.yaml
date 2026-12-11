@@ -1,0 +1,33 @@
+# Copiar para infra/compose.yaml no projeto.
+#
+# Este docker-compose existe SOMENTE para rodar o Postgres localmente durante
+# desenvolvimento e testes automatizados. Em produção o banco NÃO roda em Docker
+# (usar Neon, para projetos web, ou a instância Postgres própria da empresa,
+# para serviços backend).
+#
+# Uso:
+#   docker compose -f infra/compose.yaml up -d
+#   # roda os testes apontando para postgresql://postgres:postgres@localhost:5433/app_test
+#   docker compose -f infra/compose.yaml down -v
+
+services:
+  postgres-test:
+    image: postgres:16-alpine
+    container_name: postgres-test
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: app_test
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres-test-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres-test-data:

@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-mono:
+    ui-monospace, "SF Mono", "JetBrains Mono", "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+  --breakpoint-wide: 100rem;
+  --color-bg: #050505;
+  --color-panel: #0d0d0d;
+  --color-line: #262626;
+  --color-ink: #e8e8e8;
+  --color-dim: #8a8a8a;
+  --color-amber: #ffa028;
+  --color-up: #3ddc5a;
+  --color-down: #ff5c5c;
+  --color-series-1: #338ced;
+  --color-series-2: #e76624;
+}
+
+html,
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.thin-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #333 transparent;
+}
+
+@keyframes tape {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.tape {
+  animation: tape 90s linear infinite;
+}
+
+.tape:hover {
+  animation-play-state: paused;
+}
+
+@keyframes flash-up {
+  from {
+    background-color: rgb(61 220 90 / 0.35);
+  }
+}
+
+@keyframes flash-down {
+  from {
+    background-color: rgb(255 92 92 / 0.35);
+  }
+}
+
+.flash-up {
+  animation: flash-up 1.2s ease-out;
+}
+
+.flash-down {
+  animation: flash-down 1.2s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tape,
+  .flash-up,
+  .flash-down {
+    animation: none;
+  }
+}

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>InfoMoney</title>
+	<atom:link href="https://www.infomoney.com.br/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.infomoney.com.br/</link>
+	<description>resumo</description>
+	<lastBuildDate>Fri, 11 Dec 2026 13:28:27 +0000</lastBuildDate>
+	<language>pt-BR</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.9.12</generator>
+
+<image>
+	<url>https://www.infomoney.com.br/wp-content/uploads/2019/10/IM-Favicon.png?fit=32%2C32&#038;quality=70&#038;strip=all</url>
+	<title>InfoMoney</title>
+	<link>https://www.infomoney.com.br/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+<site xmlns="com-wordpress:feed-additions:1">161989173</site>	<item>
+		<title>Anvisa recolhe lote de coxinhas contaminadas com bactérias e suplementos sem registro</title>
+		<link>https://www.infomoney.com.br/saude/anvisa-recolhe-lote-coxinhas-contaminadas-bacterias-suplementos-sem-registro/</link>
+		
+		<dc:creator><![CDATA[camilalutfi]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 13:30:00 +0000</pubDate>
+				<category><![CDATA[Saúde]]></category>
+		<category><![CDATA[Anvisa]]></category>
+		<category><![CDATA[Vigilância Sanitária]]></category>
+		<guid isPermaLink="false">https://www.infomoney.com.br/?p=3619476</guid>
+
+					<description>resumo</description>
+										
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">3619476</post-id>	</item><item>
+		<title>Ibovespa Hoje Ao Vivo: Bolsa sobre após aprovação do pacote fiscal</title>
+		<link>https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/</link>
+		
+		<dc:creator><![CDATA[Felipe Alves]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 13:27:21 +0000</pubDate>
+				<category><![CDATA[Mercados]]></category>
+		<category><![CDATA[Ações]]></category>
+		<category><![CDATA[Ao Vivo]]></category>
+		<category><![CDATA[Bolsa]]></category>
+		<category><![CDATA[Câmbio]]></category>
+		<category><![CDATA[Dólar]]></category>
+		<category><![CDATA[Ibovespa]]></category>
+		<category><![CDATA[Trader]]></category>
+		<guid isPermaLink="false">https://www.infomoney.com.br/?p=3619216</guid>
+
+					<description>resumo</description>
+										
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">3619216</post-id>	</item><item>
+		<title>Harry e Meghan estão entre milhões cujos dados de passaporte podem ter sido expostos</title>
+		<link>https://www.infomoney.com.br/mundo/harry-e-meghan-estao-entre-milhoes-cujos-dados-de-passaporte-podem-ter-sido-expostos/</link>
+		
+		<dc:creator><![CDATA[Reuters]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 13:15:47 +0000</pubDate>
+				<category><![CDATA[Mundo]]></category>
+		<category><![CDATA[Ataque hacker]]></category>
+		<category><![CDATA[Megavazamento]]></category>
+		<category><![CDATA[Meghan Markle]]></category>
+		<guid isPermaLink="false">https://www.infomoney.com.br/?p=3619413</guid>
+
+					<description>resumo</description>
+										
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">3619413</post-id>	</item></channel></rss>

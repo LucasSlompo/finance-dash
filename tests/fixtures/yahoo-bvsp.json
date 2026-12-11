@@ -1,0 +1,40 @@
+{
+ "chart": {
+  "result": [
+   {
+    "meta": {
+     "currency": "BRL",
+     "symbol": "^BVSP",
+     "regularMarketPrice": 166468.45,
+     "chartPreviousClose": 165566.44,
+     "previousClose": 165566.44,
+     "regularMarketTime": 1796994961,
+     "shortName": "IBOVESPA",
+     "longName": "IBOVESPA",
+     "exchangeTimezoneName": "America/Sao_Paulo"
+    },
+    "timestamp": [
+     1796994000,
+     1796994300,
+     1796994600,
+     1796994900,
+     1796994961
+    ],
+    "indicators": {
+     "quote": [
+      {
+       "close": [
+        166584.390625,
+        166640.171875,
+        166434.0625,
+        166508.78125,
+        166468.453125
+       ]
+      }
+     ]
+    }
+   }
+  ],
+  "error": null
+ }
+}

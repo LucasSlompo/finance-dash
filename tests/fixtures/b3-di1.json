@@ -1,0 +1,288 @@
+{
+ "BizSts": {
+  "cd": "OK"
+ },
+ "Msg": {
+  "dtTm": "2026-12-11 10:28:36"
+ },
+ "Scty": [
+  {
+   "SctyQtn": {
+    "bottomLmtPric": 13.095,
+    "prvsDayAdjstmntPric": 13.755,
+    "topLmtPric": 14.46,
+    "opngPric": 13.725,
+    "minPric": 13.725,
+    "maxPric": 13.725,
+    "avrgPric": 13.725,
+    "curPrc": 13.725
+   },
+   "asset": {
+    "AsstSummry": {
+     "grssAmt": 5532339.6,
+     "mtrtyCode": "2027-08-02",
+     "opnCtrcts": 148606,
+     "tradQty": 1,
+     "traddCtrctsQty": 60
+    },
+    "code": "DI1"
+   },
+   "buyOffer": {
+    "price": 13.72
+   },
+   "mkt": {
+    "cd": "FUT"
+   },
+   "sellOffer": {
+    "price": 13.735
+   },
+   "symb": "DI1Q27",
+   "desc": "DI DE 1 DIA"
+  },
+  {
+   "SctyQtn": {
+    "bottomLmtPric": 13.15,
+    "prvsDayAdjstmntPric": 13.751,
+    "topLmtPric": 14.4,
+    "opngPric": 13.74,
+    "minPric": 13.72,
+    "maxPric": 13.75,
+    "avrgPric": 13.7365,
+    "curPrc": 13.73
+   },
+   "asset": {
+    "AsstSummry": {
+     "grssAmt": 1915556478.37,
+     "mtrtyCode": "2027-07-01",
+     "opnCtrcts": 3347269,
+     "tradQty": 749,
+     "traddCtrctsQty": 20544
+    },
+    "code": "DI1"
+   },
+   "buyOffer": {
+    "price": 13.725
+   },
+   "mkt": {
+    "cd": "FUT"
+   },
+   "sellOffer": {
+    "price": 13.73
+   },
+   "symb": "DI1N27",
+   "desc": "DI DE 1 DIA"
+  },
+  {
+   "SctyQtn": {
+    "bottomLmtPric": 13.18,
+    "prvsDayAdjstmntPric": 13.718,
+    "topLmtPric": 14.295,
+    "opngPric": 13.705,
+    "minPric": 13.705,
+    "maxPric": 13.72,
+    "avrgPric": 13.7155,
+    "curPrc": 13.72
+   },
+   "asset": {
+    "AsstSummry": {
+     "grssAmt": 230099996.8,
+     "mtrtyCode": "2027-06-01",
+     "opnCtrcts": 218593,
+     "tradQty": 20,
+     "traddCtrctsQty": 2440
+    },
+    "code": "DI1"
+   },
+   "buyOffer": {
+    "price": 13.705
+   },
+   "mkt": {
+    "cd": "FUT"
+   },
+   "sellOffer": {
+    "price": 13.71
+   },
+   "symb": "DI1M27",
+   "desc": "DI DE 1 DIA"
+  },
+  {
+   "SctyQtn": {
+    "bottomLmtPric": 13.205,
+    "prvsDayAdjstmntPric": 13.706,
+    "topLmtPric": 14.205,
+    "opngPric": 13.695,
+    "minPric": 13.695,
+    "maxPric": 13.695,
+    "avrgPric": 13.695,
+    "curPrc": 13.695
+   },
+   "asset": {
+    "AsstSummry": {
+     "grssAmt": 14291494.5,
+     "mtrtyCode": "2027-05-03",
+     "opnCtrcts": 372327,
+     "tradQty": 4,
+     "traddCtrctsQty": 150
+    },
+    "code": "DI1"
+   },
+   "buyOffer": {
+    "price": 13.69
+   },
+   "mkt": {
+    "cd": "FUT"
+   },
+   "sellOffer": {
+    "price": 13.7
+   },
+   "symb": "DI1K27",
+   "desc": "DI DE 1 DIA"
+  },
+  {
+   "SctyQtn": {
+    "bottomLmtPric": 13.275,
+    "prvsDayAdjstmntPric": 13.693,
+    "topLmtPric": 14.13,
+    "opngPric": 13.685,
+    "minPric": 13.685,
+    "maxPric": 13.705,
+    "avrgPric": 13.6959,
+    "curPrc": 13.695
+   },
+   "asset": {
+    "AsstSummry": {
+     "grssAmt": 606695952.76,
+     "mtrtyCode": "2027-04-01",
+     "opnCtrcts": 3326023,
+     "tradQty": 185,
+     "traddCtrctsQty": 6300
+    },
+    "code": "DI1"
+   },
+   "buyOffer": {
+    "price": 13.685
+   },
+   "mkt": {
+    "cd": "FUT"
+   },
+   "sellOffer": {
+    "price": 13.69
+   },
+   "symb": "DI1J27",
+   "desc": "DI DE 1 DIA"
+  },
+  {
+   "SctyQtn": {
+    "bottomLmtPric": 13.343,
+    "prvsDayAdjstmntPric": 13.673,
+    "topLmtPric": 14.033,
+    "opngPric": 13.671,
+    "minPric": 13.671,
+    "maxPric": 13.674,
+    "avrgPric": 13.6719,
+    "curPrc": 13.674
+   },
+   "asset": {
+    "AsstSummry": {
+     "grssAmt": 60674200.55,
+     "mtrtyCode": "2027-03-01",
+     "opnCtrcts": 534752,
+     "tradQty": 7,
+     "traddCtrctsQty": 623
+    },
+    "code": "DI1"
+   },
+   "buyOffer": {
+    "price": 13.669
+   },
+   "mkt": {
+    "cd": "FUT"
+   },
+   "sellOffer": {
+    "price": 13.672
+   },
+   "symb": "DI1H27",
+   "desc": "DI DE 1 DIA"
+  },
+  {
+   "SctyQtn": {
+    "bottomLmtPric": 13.41,
+    "prvsDayAdjstmntPric": 13.66,
+    "topLmtPric": 13.98,
+    "opngPric": 13.656,
+    "minPric": 13.656,
+    "maxPric": 13.656,
+    "avrgPric": 13.656,
+    "curPrc": 13.656
+   },
+   "asset": {
+    "AsstSummry": {
+     "grssAmt": 29486328.0,
+     "mtrtyCode": "2027-02-01",
+     "opnCtrcts": 816526,
+     "tradQty": 1,
+     "traddCtrctsQty": 300
+    },
+    "code": "DI1"
+   },
+   "buyOffer": {
+    "price": 13.656
+   },
+   "mkt": {
+    "cd": "FUT"
+   },
+   "sellOffer": {
+    "price": 13.659
+   },
+   "symb": "DI1G27",
+   "desc": "DI DE 1 DIA"
+  },
+  {
+   "SctyQtn": {
+    "bottomLmtPric": 13.463,
+    "prvsDayAdjstmntPric": 13.653,
+    "topLmtPric": 13.893,
+    "opngPric": 13.654,
+    "minPric": 13.652,
+    "maxPric": 13.654,
+    "avrgPric": 13.654,
+    "curPrc": 13.654
+   },
+   "asset": {
+    "AsstSummry": {
+     "grssAmt": 360626619.29,
+     "mtrtyCode": "2027-01-04",
+     "opnCtrcts": 8889972,
+     "tradQty": 41,
+     "traddCtrctsQty": 3632
+    },
+    "code": "DI1"
+   },
+   "buyOffer": {
+    "price": 13.652
+   },
+   "mkt": {
+    "cd": "FUT"
+   },
+   "sellOffer": {
+    "price": 13.654
+   },
+   "symb": "DI1F27",
+   "desc": "DI DE 1 DIA"
+  },
+  {
+   "SctyQtn": {},
+   "asset": {
+    "AsstSummry": {
+     "mtrtyCode": "9999-12-31"
+    },
+    "code": "DI1"
+   },
+   "mkt": {
+    "cd": "SPOT"
+   },
+   "symb": "DI1D",
+   "desc": "DI1"
+  }
+ ]
+}

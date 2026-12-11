@@ -1,0 +1,170 @@
+{
+ "BizSts": {
+  "cd": "OK"
+ },
+ "Msg": {
+  "dtTm": "2026-12-11 10:28:19"
+ },
+ "Scty": [
+  {
+   "SctyQtn": {
+    "bottomLmtPric": 5545.5,
+    "prvsDayAdjstmntPric": 5954.339,
+    "topLmtPric": 6371.5
+   },
+   "asset": {
+    "AsstSummry": {
+     "mtrtyCode": "2027-06-01"
+    },
+    "code": "DOL"
+   },
+   "mkt": {
+    "cd": "FUT"
+   },
+   "symb": "DOLM27",
+   "desc": "DOLAR COMERCIAL FUTURO"
+  },
+  {
+   "SctyQtn": {
+    "bottomLmtPric": 5519.5,
+    "prvsDayAdjstmntPric": 5921.691,
+    "topLmtPric": 6330
+   },
+   "asset": {
+    "AsstSummry": {
+     "mtrtyCode": "2027-05-03"
+    },
+    "code": "DOL"
+   },
+   "mkt": {
+    "cd": "FUT"
+   },
+   "symb": "DOLK27",
+   "desc": "DOLAR COMERCIAL FUTURO"
+  },
+  {
+   "SctyQtn": {
+    "bottomLmtPric": 5497,
+    "prvsDayAdjstmntPric": 5888.73,
+    "topLmtPric": 6286
+   },
+   "asset": {
+    "AsstSummry": {
+     "mtrtyCode": "2027-04-01"
+    },
+    "code": "DOL"
+   },
+   "mkt": {
+    "cd": "FUT"
+   },
+   "symb": "DOLJ27",
+   "desc": "DOLAR COMERCIAL FUTURO"
+  },
+  {
+   "SctyQtn": {
+    "bottomLmtPric": 5467,
+    "prvsDayAdjstmntPric": 5851.668,
+    "topLmtPric": 6242
+   },
+   "asset": {
+    "AsstSummry": {
+     "mtrtyCode": "2027-03-01"
+    },
+    "code": "DOL"
+   },
+   "buyOffer": {
+    "price": 5808.5
+   },
+   "mkt": {
+    "cd": "FUT"
+   },
+   "sellOffer": {
+    "price": 5829.5
+   },
+   "symb": "DOLH27",
+   "desc": "DOLAR COMERCIAL FUTURO"
+  },
+  {
+   "SctyQtn": {
+    "bottomLmtPric": 5453,
+    "prvsDayAdjstmntPric": 5824.335,
+    "topLmtPric": 6198.5,
+    "opngPric": 5780,
+    "minPric": 5780,
+    "maxPric": 5780,
+    "avrgPric": 5780,
+    "curPrc": 5780
+   },
+   "asset": {
+    "AsstSummry": {
+     "grssAmt": 8670000.0,
+     "mtrtyCode": "2027-02-01",
+     "opnCtrcts": 6080,
+     "tradQty": 5,
+     "traddCtrctsQty": 30
+    },
+    "code": "DOL"
+   },
+   "buyOffer": {
+    "price": 5789
+   },
+   "mkt": {
+    "cd": "FUT"
+   },
+   "sellOffer": {
+    "price": 5794
+   },
+   "symb": "DOLG27",
+   "desc": "DOLAR COMERCIAL FUTURO"
+  },
+  {
+   "SctyQtn": {
+    "bottomLmtPric": 5443,
+    "prvsDayAdjstmntPric": 5790.228,
+    "topLmtPric": 6137.5,
+    "opngPric": 5767.5,
+    "minPric": 5742,
+    "maxPric": 5775.5,
+    "avrgPric": 5758.4879,
+    "curPrc": 5759
+   },
+   "asset": {
+    "AsstSummry": {
+     "grssAmt": 8649249625.0,
+     "mtrtyCode": "2027-01-04",
+     "opnCtrcts": 850866,
+     "tradQty": 3603,
+     "traddCtrctsQty": 30215
+    },
+    "code": "DOL"
+   },
+   "buyOffer": {
+    "price": 5758
+   },
+   "mkt": {
+    "cd": "FUT"
+   },
+   "sellOffer": {
+    "price": 5758.5
+   },
+   "symb": "DOLF27",
+   "desc": "DOLAR COMERCIAL FUTURO"
+  },
+  {
+   "SctyQtn": {
+    "exrcPric": 5000
+   },
+   "asset": {
+    "AsstSummry": {
+     "mtrtyCode": "2027-08-02"
+    },
+    "code": "DOL"
+   },
+   "mkt": {
+    "cd": "OPTEXER"
+   },
+   "symb": "DOLQ27P005000E",
+   "desc": "OPCOES DE DOLAR COMERCIAL"
+  }
+ ]
+}

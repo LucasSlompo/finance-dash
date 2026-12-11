@@ -1,0 +1,47 @@
+[
+  {
+    "NC": "Nível Territorial (Código)",
+    "NN": "Nível Territorial",
+    "MC": "Unidade de Medida (Código)",
+    "MN": "Unidade de Medida",
+    "V": "Valor",
+    "D1C": "Brasil (Código)",
+    "D1N": "Brasil",
+    "D2C": "Variável (Código)",
+    "D2N": "Variável",
+    "D3C": "Trimestre (Código)",
+    "D3N": "Trimestre",
+    "D4C": "Setores e subsetores (Código)",
+    "D4N": "Setores e subsetores"
+  },
+  {
+    "NC": "1",
+    "NN": "Brasil",
+    "MC": "2",
+    "MN": "%",
+    "V": "2.4",
+    "D1C": "1",
+    "D1N": "Brasil",
+    "D2C": "6561",
+    "D2N": "Taxa trimestral (em relação ao mesmo período do ano anterior)",
+    "D3C": "202602",
+    "D3N": "2º trimestre 2026",
+    "D4C": "90707",
+    "D4N": "PIB a preços de mercado"
+  },
+  {
+    "NC": "1",
+    "NN": "Brasil",
+    "MC": "2",
+    "MN": "%",
+    "V": "1.1",
+    "D1C": "1",
+    "D1N": "Brasil",
+    "D2C": "6561",
+    "D2N": "Taxa trimestral (em relação ao mesmo período do ano anterior)",
+    "D3C": "202603",
+    "D3N": "3º trimestre 2026",
+    "D4C": "90707",
+    "D4N": "PIB a preços de mercado"
+  }
+]

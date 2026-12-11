@@ -1,0 +1,73 @@
+{
+  "name": "finance-dash",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Terminal financeiro em tela única: bolsa, câmbio, juros, macro e notícias quase em tempo real.",
+  "scripts": {
+    "dev": "npm run services:up && npm run services:wait:database && npm run migrations:up && npm run db:seed && next dev",
+    "build": "next build",
+    "db:seed": "node infra/scripts/seed.js",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run lint:prettier:check && npm run lint:eslint:check && npm run typecheck && npm run services:up && npm run services:wait:database && npm run migrations:up && jest --runInBand",
+    "posttest": "npm run services:stop",
+    "test:watch": "jest --watchAll --runInBand --verbose",
+    "test:e2e": "npm run services:up && npm run services:wait:database && npm run migrations:up && concurrently -n next,jest --hide next -k -s command-jest \"next dev\" \"jest --config jest.e2e.config.js --runInBand\"",
+    "posttest:e2e": "npm run services:stop",
+    "services:up": "docker compose -f infra/compose.yaml up -d",
+    "services:stop": "docker compose -f infra/compose.yaml stop",
+    "services:down": "docker compose -f infra/compose.yaml down",
+    "services:wait:database": "node infra/scripts/wait-for-postgres.js",
+    "migrations:create": "node-pg-migrate -m infra/migrations create",
+    "migrations:up": "node-pg-migrate -m infra/migrations --envPath .env.development up",
+    "migrations:up:dry": "node-pg-migrate -m infra/migrations --envPath .env.development --dry-run up",
+    "lint:prettier:check": "prettier --check .",
+    "lint:prettier:fix": "prettier --write .",
+    "lint:eslint:check": "eslint . --max-warnings 0",
+    "lint:eslint:fix": "eslint --fix .",
+    "prepare": "husky",
+    "commit": "cz"
+  },
+  "config": {
+    "commitizen": {
+      "path": "cz-conventional-changelog"
+    }
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1",
+    "lucide-react": "^1.90.0",
+    "next": "^16.5.1",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@eslint/css": "^2.0.1",
+    "@eslint/js": "^10.0.1",
+    "@eslint/json": "^2.1.2",
+    "@eslint/markdown": "^9.0.0",
+    "@tailwindcss/turbopack": "^4.3.5",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "commitizen": "^6.0.0",
+    "concurrently": "^10.1.0",
+    "cz-conventional-changelog": "^6.1.2",
+    "dotenv": "^18.0.10",
+    "eslint": "^10.16.0",
+    "eslint-config-next": "^16.5.1",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-jest": "^29.17.5",
+    "globals": "^17.15.0",
+    "husky": "^9.1.7",
+    "jest": "^30.5.2",
+    "node-pg-migrate": "^9.0.1",
+    "prettier": "^3.10.2",
+    "tailwindcss": "^4.3.5",
+    "ts-jest": "^29.4.15",
+    "typescript": "^5.9.3"
+  }
+}
