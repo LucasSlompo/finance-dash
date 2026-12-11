@@ -7,6 +7,7 @@
     "dev": "npm run services:up && npm run services:wait:database && npm run migrations:up && npm run db:seed && next dev -p 3100",
     "dev:neon": "npm run migrations:up && npm run db:seed && next dev -p 3100",
     "build": "next build",
+    "vercel-build": "node-pg-migrate -m infra/migrations up && node infra/scripts/seed.js && next build",
     "db:seed": "node infra/scripts/seed.js",
     "typecheck": "tsc --noEmit",
     "test": "npm run lint:prettier:check && npm run lint:eslint:check && npm run typecheck && npm run services:up && npm run services:wait:database && npm run migrations:up && jest --runInBand",

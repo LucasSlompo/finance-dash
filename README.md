@@ -90,6 +90,31 @@ npm run dev
 O `npm run dev` sobe o Postgres (`infra/compose.yaml`), roda as migrations, popula a lista de
 ações padrão e inicia o Next.js.
 
+## Publicar na Vercel
+
+O projeto já está pronto para a Vercel: `vercel.json` (funções em São Paulo, `gru1`) e o script
+`vercel-build`, que roda as migrations e a carga inicial no Neon antes do `next build`.
+
+1. Em <https://vercel.com>, entre com o GitHub e clique em **Add New → Project**. Importe o
+   repositório `finance-dash` (autorize o acesso da Vercel ao repositório, se for privado).
+2. Em **Environment Variables**, cadastre:
+   - `DATABASE_URL`: connection string do Neon. Prefira a versão _pooled_ (host com
+     `-pooler`), terminando em `?sslmode=verify-full`.
+   - `DASHBOARD_PASSWORD` (recomendado): senha de acesso ao painel. Sem ela, qualquer pessoa com
+     o link vê o painel e consegue editar a lista de ações. Opcional: `DASHBOARD_USER` (padrão
+     `admin`).
+3. Clique em **Deploy**. A Vercel publica a branch `main` em produção e cada outra branch como
+   _preview_.
+
+Observações:
+
+- O plano gratuito (Hobby) da Vercel não permite uso comercial; para uso na empresa, use o
+  plano Pro.
+- Cada aba aberta consulta a API a cada 15–20 s (cerca de 450 requisições por hora). Para poucos
+  usuários cabe folgado nos limites da Vercel.
+- O site de cotações da B3 às vezes bloqueia IPs de data center. Se o painel JUROS/FX ficar com a
+  bolinha vermelha na Vercel, é isso — os demais painéis seguem funcionando.
+
 ## Testes
 
 > Os testes de integração **apagam** a tabela `watchlist`. Rode-os só contra o Postgres local
@@ -111,8 +136,10 @@ fontes externas reais, então precisa de internet).
 
 ## Variáveis de ambiente
 
-| Variável       | Descrição                                                                                                           |
-| -------------- | ------------------------------------------------------------------------------------------------------------------- |
-| `DATABASE_URL` | Connection string do Postgres: Neon (`...neon.tech/neondb?sslmode=verify-full`) ou o local de `infra/compose.yaml`. |
+| Variável             | Descrição                                                                                                           |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| `DATABASE_URL`       | Connection string do Postgres: Neon (`...neon.tech/neondb?sslmode=verify-full`) ou o local de `infra/compose.yaml`. |
+| `DASHBOARD_PASSWORD` | Opcional. Se definida, o painel pede usuário/senha (HTTP Basic).                                                    |
+| `DASHBOARD_USER`     | Opcional. Usuário do login (padrão `admin`).                                                                        |
 
 Veja `.env.example`. Nunca commite `.env.development`.
