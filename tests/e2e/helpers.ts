@@ -1,4 +1,4 @@
-export const BASE_URL = process.env.E2E_BASE_URL ?? "http://localhost:3000";
+export const BASE_URL = process.env.E2E_BASE_URL ?? "http://localhost:3100";
 
 /** Espera o `next dev` responder (até ~30s). */
 export async function waitForWebServer(path = "/api/watchlist", attempts = 60) {

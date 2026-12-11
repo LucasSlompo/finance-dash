@@ -9,8 +9,8 @@ export function getPool(): Pool {
   if (!process.env.DATABASE_URL) throw new Error("DATABASE_URL não configurada");
   return (globalForDb.__pgPool ??= new Pool({
     connectionString: process.env.DATABASE_URL,
+    // SSL (Neon) vem da própria connection string: ?sslmode=verify-full
     max: 5,
-    ssl: /sslmode=require/.test(process.env.DATABASE_URL) ? { rejectUnauthorized: false } : undefined,
   }));
 }
 

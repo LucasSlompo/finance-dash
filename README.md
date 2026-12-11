@@ -42,7 +42,38 @@ em 2 colunas (ou 1, no celular) com rolagem.
 
 ## Rodando localmente
 
-Pré-requisitos: Node 24 e Docker (para o Postgres local).
+O painel sobe em **http://localhost:3100** (porta escolhida para não conflitar com outras
+aplicações em 3000, 3001, 9026 e 9027).
+
+Pré-requisito: Node 24. Escolha **uma** das opções de banco:
+
+### Opção A — Neon (sem Docker, recomendado para máquinas da empresa)
+
+1. Crie uma conta gratuita em <https://console.neon.tech> e um projeto (região São Paulo,
+   `sa-east-1`).
+2. No painel do projeto, clique em **Connect** e copie a _connection string_.
+3. Instale as dependências e crie o arquivo de configuração:
+
+```bash
+npm install
+```
+
+```bash
+cp .env.example .env.development
+```
+
+4. Em `.env.development`, troque o `DATABASE_URL` pela connection string do Neon, terminando em
+   `?sslmode=verify-full` (substitua `sslmode=require` e remova `&channel_binding=require`, se
+   aparecerem).
+5. Suba o painel (cria a tabela, cadastra as ações padrão e inicia o servidor):
+
+```bash
+npm run dev:neon
+```
+
+### Opção B — Postgres local via Docker
+
+Com o Docker Desktop aberto:
 
 ```bash
 npm install
@@ -57,9 +88,12 @@ npm run dev
 ```
 
 O `npm run dev` sobe o Postgres (`infra/compose.yaml`), roda as migrations, popula a lista de
-ações padrão e inicia o Next.js em <http://localhost:3000>.
+ações padrão e inicia o Next.js.
 
 ## Testes
+
+> Os testes de integração **apagam** a tabela `watchlist`. Rode-os só contra o Postgres local
+> (Docker) ou contra uma _branch_ de teste do Neon — nunca contra o banco que você usa no dia a dia.
 
 ```bash
 npm test
@@ -77,8 +111,8 @@ fontes externas reais, então precisa de internet).
 
 ## Variáveis de ambiente
 
-| Variável       | Descrição                                                                         |
-| -------------- | --------------------------------------------------------------------------------- |
-| `DATABASE_URL` | Connection string do Postgres (local: o de `infra/compose.yaml`; produção: Neon). |
+| Variável       | Descrição                                                                                                           |
+| -------------- | ------------------------------------------------------------------------------------------------------------------- |
+| `DATABASE_URL` | Connection string do Postgres: Neon (`...neon.tech/neondb?sslmode=verify-full`) ou o local de `infra/compose.yaml`. |
 
 Veja `.env.example`. Nunca commite `.env.development`.
